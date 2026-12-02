@@ -9,7 +9,7 @@
   <br/><br/>
 
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&duration=3000&pause=1000&color=8B0000&center=true&vCenter=true&width=550&lines=%3E+Hey+There!+I+am+Putu+Adhiatman;%3E+UI%2FUX+Designer;%3E+Front-End+Enthusiast;%3E+IT+Student+%26+Tech+Enthusiast" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&duration=3000&pause=1000&color=8B0000&center=true&vCenter=true&width=550&lines=%3E+Hey+There!+I+am+Putu+Adhiatman;%3E+UI%2FUX+Designer;%3E+Front-End+Enthusiast;%3E+IT+Student+from+Bali" alt="Typing SVG" />
   </a>
 
   <p>
@@ -35,58 +35,21 @@
 
   <img src="https://capsule-render.vercel.app/api?type=rect&color=8B0000&height=3" width="60%" alt="divider" />
 
-</div>
+  <br/>
 
-## About Me
+  ## 🛠️ Tech Stack
 
-- Mahasiswa **Teknologi Informasi** di Denpasar, Bali — fokus di **UI/UX design**.
-- Merancang tampilan di **Figma**, lalu menerjemahkannya jadi antarmuka web yang responsif dan enak dipakai.
-- Suka detail visual: tipografi, layout, animasi, dan konsistensi design system.
-- Latar belakang teknis dari banyak tugas kuliah, jadi paham juga sisi **backend (PHP, MySQL, Laravel, Go)** — desainnya bisa langsung jalan, bukan cuma mockup.
-- Terbiasa kerja tim — pernah jadi kontributor di project platform donasi dan aplikasi Android teman.
+  <img src="https://skillicons.dev/icons?i=figma,html,css,js,tailwind,php,mysql,laravel,go,docker,kotlin,git,vscode&theme=dark&perline=13" alt="Tech Stack" />
 
-<br/>
+  <br/><br/>
 
-<div align="center">
+  ## 📊 GitHub Stats
 
-## Tech Stack
+  <img src="https://github-readme-stats.vercel.app/api?username=USERNAME&show_icons=true&theme=dark&title_color=8B0000&icon_color=8B0000&bg_color=0d1117&hide_border=true" height="160" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=USERNAME&layout=compact&theme=dark&title_color=8B0000&bg_color=0d1117&hide_border=true" height="160" alt="Top Languages" />
 
-**Design**
+  <br/><br/>
 
-<img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" alt="Figma" />
-<img src="https://img.shields.io/badge/UI%2FUX-Design-8B0000?style=for-the-badge" alt="UI/UX Design" />
+  ## 🎧 Now Playing
 
-**Front-End**
-
-<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
-<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
-<img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" alt="Tailwind CSS" />
-
-**Back-End & Lainnya**
-
-<img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP" />
-<img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
-<img src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" alt="Laravel" />
-<img src="https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white" alt="Go" />
-<img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
-<img src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" alt="Kotlin" />
-<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-<img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white" alt="VS Code" />
-
-## GitHub Stats
-<br/>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/LucioousSs/LucioousSs/output/github-contribution-grid-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/LucioousSs/LucioousSs/output/github-contribution-grid-snake.svg">
-  <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/LucioousSs/LucioousSs/output/github-contribution-grid-snake.svg">
-</picture>
-
-## Now Playing
-
-<a href="https://spotify-github-profile.kittinanx.com/api/view?uid=31z2s3bdahk3rlussry2usryzlai&redirect=true" target="_blank">
-  <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=31z2s3bdahk3rlussry2usryzlai&cover_image=true&theme=novatorem&show_offline=false&background_color=121212&interchange=false&profanity=false&hide_remaster=false&bar_color=53b14f&bar_color_cover=false" alt="Spotify Status" />
-</a>
-
-</div>
+  <a href="https://spotify-github-profile.kittinanx.com/api/view?uid=31z2s3bdahk3rlussry2usryzlai&redirect=true" target="_blank">
