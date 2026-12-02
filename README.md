@@ -1,9 +1,7 @@
 <div align="center">
 
-  <img src="https://i.imgur.com/ojYtln5.gif" width="400" height="250" alt="Itachi Animation" />
-
-  <br/><br/>
-
+  <img src="https://i.imgur.com/ojYtln5.gif" width="400" height="350" alt="Itachi Animation" />
+  <br/>
   <img src="https://capsule-render.vercel.app/api?type=rect&color=8B0000&height=3" width="60%" alt="divider" />
 
   <br/>
