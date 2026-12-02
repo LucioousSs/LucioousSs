@@ -1,13 +1,12 @@
 <div align="center">
 
-  <img src="https://i.imgur.com/ojYtln5.gif" width="400" alt="Itachi Animation" />
+  <img src="https://i.imgur.com/ojYtln5.gif" width="400" height="250" alt="Itachi Animation" />
 
   <br/><br/>
 
   <img src="https://capsule-render.vercel.app/api?type=rect&color=8B0000&height=3" width="60%" alt="divider" />
 
-  <br/><br/>
-
+  <br/>
  <a href="https://git.io/typing-svg">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&duration=3000&pause=1000&color=FFFFFF&center=true&vCenter=true&width=550&lines=%3E+Hey+There!+I+am+Putu+Adhiatman;%3E+UI%2FUX+Designer;%3E+Front-End+Enthusiast;%3E+IT+Student+from+Bali" />
