@@ -43,13 +43,24 @@
 
   <br/><br/>
 
-  ## 📊 GitHub Stats
+  ## 🐍 Contribution Snake
 
-  <img src="https://github-readme-stats.vercel.app/api?username=USERNAME&show_icons=true&theme=dark&title_color=8B0000&icon_color=8B0000&bg_color=0d1117&hide_border=true" height="160" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=USERNAME&layout=compact&theme=dark&title_color=8B0000&bg_color=0d1117&hide_border=true" height="160" alt="Top Languages" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/USERNAME/USERNAME/output/github-contribution-grid-snake-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/USERNAME/USERNAME/output/github-contribution-grid-snake.svg">
+    <img alt="Contribution snake" src="https://raw.githubusercontent.com/USERNAME/USERNAME/output/github-contribution-grid-snake.svg" />
+  </picture>
 
   <br/><br/>
 
   ## 🎧 Now Playing
 
   <a href="https://spotify-github-profile.kittinanx.com/api/view?uid=31z2s3bdahk3rlussry2usryzlai&redirect=true" target="_blank">
+    <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=31z2s3bdahk3rlussry2usryzlai&cover_image=true&theme=novatorem&show_offline=true&background_color=121212&interchange=false&profanity=false&hide_remaster=false&bar_color=53b14f&bar_color_cover=false" alt="Spotify Status" />
+  </a>
+
+  <br/>
+
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=8B0000&height=100&section=footer" width="100%" alt="footer" />
+
+</div>
