@@ -1,6 +1,6 @@
 <div align="center">
 
-  <img src="https://i.imgur.com/ojYtln5.gif" width="600" alt="Itachi Animation" />
+  <img src="https://i.imgur.com/ojYtln5.gif" width="400" alt="Itachi Animation" />
 
   <br/><br/>
 
@@ -8,9 +8,13 @@
 
   <br/><br/>
 
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&duration=3000&pause=1000&color=8B0000&center=true&vCenter=true&width=550&lines=%3E+Hey+There!+I+am+Putu+Adhiatman;%3E+UI%2FUX+Designer;%3E+Front-End+Enthusiast;%3E+IT+Student+from+Bali" alt="Typing SVG" />
-  </a>
+ <a href="https://git.io/typing-svg">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&duration=3000&pause=1000&color=FFFFFF&center=true&vCenter=true&width=550&lines=%3E+Hey+There!+I+am+Putu+Adhiatman;%3E+UI%2FUX+Designer;%3E+Front-End+Enthusiast;%3E+IT+Student+from+Bali" />
+    <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&duration=3000&pause=1000&color=1F2328&center=true&vCenter=true&width=550&lines=%3E+Hey+There!+I+am+Putu+Adhiatman;%3E+UI%2FUX+Designer;%3E+Front-End+Enthusiast;%3E+IT+Student+from+Bali" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&duration=3000&pause=1000&color=FFFFFF&center=true&vCenter=true&width=550&lines=%3E+Hey+There!+I+am+Putu+Adhiatman;%3E+UI%2FUX+Designer;%3E+Front-End+Enthusiast;%3E+IT+Student+from+Bali" alt="Typing SVG" />
+  </picture>
+</a>
 
   <p>
     <code>[ Undergraduate Information Technology Student &amp; UI/UX Designer ]</code><br/>
@@ -45,19 +49,20 @@
 
   ## 🐍 Contribution Snake
 
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/USERNAME/USERNAME/output/github-contribution-grid-snake-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/USERNAME/USERNAME/output/github-contribution-grid-snake.svg">
-    <img alt="Contribution snake" src="https://raw.githubusercontent.com/USERNAME/USERNAME/output/github-contribution-grid-snake.svg" />
-  </picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/LucioousSs/LucioousSs/output/github-contribution-grid-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/LucioousSs/LucioousSs/output/github-contribution-grid-snake.svg">
+  <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/LucioousSs/LucioousSs/output/github-contribution-grid-snake.svg">
+</picture>
 
   <br/><br/>
 
   ## 🎧 Now Playing
 
   <a href="https://spotify-github-profile.kittinanx.com/api/view?uid=31z2s3bdahk3rlussry2usryzlai&redirect=true" target="_blank">
-    <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=31z2s3bdahk3rlussry2usryzlai&cover_image=true&theme=novatorem&show_offline=true&background_color=121212&interchange=false&profanity=false&hide_remaster=false&bar_color=53b14f&bar_color_cover=false" alt="Spotify Status" />
-  </a>
+  <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=31z2s3bdahk3rlussry2usryzlai&cover_image=true&theme=novatorem&show_offline=false&background_color=121212&interchange=false&profanity=false&hide_remaster=false&bar_color=53b14f&bar_color_cover=false" alt="Spotify Status" />
+</a>
+
 
   <br/>
 
